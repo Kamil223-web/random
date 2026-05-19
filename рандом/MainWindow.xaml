@@ -1,0 +1,41 @@
+﻿<Window x:Class="GuessNumberApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Угадай число" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <StackPanel>
+            <TextBlock Text="Угадай число от 1 до 100"
+                       FontSize="18"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"
+                       FontFamily="Baskerville Old Face"/>
+
+            <TextBox x:Name="GuessTextBox"
+                     Height="30"
+                     Margin="0,0,0,10"
+                     FontSize="16" Text="35"/>
+
+            <Button Content="Проверить"
+                    Height="35"
+                    Click="CheckButton_Click"
+                    Margin="0,0,0,40"
+                    Background="Aqua"/>
+
+            <Button Content="Новая игра"
+                    Height="35"
+                    Click="NewGameButton_Click"
+                    Margin="0,0,0,10"
+                    Background="Aqua"/>
+
+            <TextBlock x:Name="ResultTextBlock"
+                       FontSize="16"
+                       TextAlignment="Center"
+                       Margin="0,10,0,10"/>
+
+            <TextBlock x:Name="AttemptsTextBlock"
+                       FontSize="14"
+                       TextAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>
